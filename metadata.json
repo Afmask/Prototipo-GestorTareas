@@ -1,0 +1,8 @@
+{
+  "name": "EduControl Pro",
+  "description": "A comprehensive academic management platform for students, teachers, and administrators to manage courses, tasks, and assignments with role-based access control.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
